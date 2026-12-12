@@ -12,13 +12,13 @@
     "lint:spell": "cspell --no-progress"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "@fontsource-variable/newsreader": "^5.3.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource-variable/newsreader": "^5.3.1",
     "astro": "^6.4.8",
-    "sass": "1.108.2"
+    "sass": "1.109.0"
   },
   "devDependencies": {
-    "cspell": "^10.5.2"
+    "cspell": "^10.7.0"
   }
 }
